@@ -1,0 +1,12 @@
+# node
+node_modules
+dist
+
+# env
+.env
+
+# prisma
+prisma/dev.db
+
+# logs
+npm-debug.log*

@@ -1,0 +1,1 @@
+#A personal knowledge manager where users can create notes and later get AI summaries & insights.
